@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-label="Mero Link">
+<style>
+  .f{font-family:'Segoe UI',Inter,Helvetica,Arial,sans-serif}.m{font-family:'Cascadia Code',Consolas,'SF Mono',Menlo,monospace}
+  .pulse{stroke-dasharray:.18 .82;animation:p 2.6s linear infinite}@keyframes p{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+  .float{animation:fl 5s ease-in-out infinite}@keyframes fl{50%{transform:translateY(-6px)}}
+  .glow{animation:gl 6s ease-in-out infinite}@keyframes gl{50%{opacity:.9}}
+</style>
+<defs><radialGradient id="r" cx="1" cy="0" r="1"><stop offset="0" stop-color="#ff5c38" stop-opacity=".45"/><stop offset="1" stop-color="#ff5c38" stop-opacity="0"/></radialGradient></defs>
+<rect x=".5" y=".5" width="599" height="299" rx="20" fill="#111114" stroke="#2a2a30"/>
+<rect class="glow" x="300" y="0" width="300" height="200" rx="20" fill="url(#r)" opacity=".6"/>
+<g class="float"><rect x="478" y="30" width="72" height="72" rx="18" fill="#ff5c38"/><path d="M499 88V72c0-8 5-14 15-14s15 6 15 14v16" fill="none" stroke="#111114" stroke-width="5" stroke-linecap="round"/><path d="M491 88V70c0-13 9-22 23-22s23 9 23 22v18" fill="none" stroke="#111114" stroke-width="3" stroke-linecap="round" opacity=".55"/><circle cx="514" cy="76" r="3.2" fill="#fff"/></g>
+<text x="40" y="58" class="m" font-size="13" letter-spacing="1.5" fill="#ff5c38">CO-FOUNDER  /  SAAS</text>
+<text x="38" y="112" class="f" font-size="40" font-weight="700" fill="#ededE8" letter-spacing="-1">Mero Link</text>
+<text x="40" y="158" class="f" font-size="18" fill="#9c9ca4">Link-in-bio platform with themes, analytics</text><text x="40" y="184" class="f" font-size="18" fill="#9c9ca4">and custom domains.</text>
+<rect x="40" y="236" width="83.39999999999999" height="28" rx="14" fill="none" stroke="#3a3a42"/><text x="81.69999999999999" y="255" text-anchor="middle" class="m" font-size="13" fill="#b8b8c0">Next.js</text><rect x="131.39999999999998" y="236" width="67" height="28" rx="14" fill="none" stroke="#3a3a42"/><text x="164.89999999999998" y="255" text-anchor="middle" class="m" font-size="13" fill="#b8b8c0">React</text><rect x="206.39999999999998" y="236" width="91.6" height="28" rx="14" fill="none" stroke="#3a3a42"/><text x="252.2" y="255" text-anchor="middle" class="m" font-size="13" fill="#b8b8c0">NextAuth</text><rect x="306" y="236" width="83.39999999999999" height="28" rx="14" fill="none" stroke="#3a3a42"/><text x="347.7" y="255" text-anchor="middle" class="m" font-size="13" fill="#b8b8c0">MongoDB</text>
+</svg>

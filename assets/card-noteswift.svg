@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-label="Note Swift">
+<style>
+  .f{font-family:'Segoe UI',Inter,Helvetica,Arial,sans-serif}.m{font-family:'Cascadia Code',Consolas,'SF Mono',Menlo,monospace}
+  .pulse{stroke-dasharray:.18 .82;animation:p 2.6s linear infinite}@keyframes p{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+  .float{animation:fl 5s ease-in-out infinite}@keyframes fl{50%{transform:translateY(-6px)}}
+  .glow{animation:gl 6s ease-in-out infinite}@keyframes gl{50%{opacity:.9}}
+</style>
+<defs><radialGradient id="r" cx="1" cy="0" r="1"><stop offset="0" stop-color="#ff5c38" stop-opacity=".45"/><stop offset="1" stop-color="#ff5c38" stop-opacity="0"/></radialGradient></defs>
+<rect x=".5" y=".5" width="599" height="299" rx="20" fill="#111114" stroke="#2a2a30"/>
+<rect class="glow" x="300" y="0" width="300" height="200" rx="20" fill="url(#r)" opacity=".6"/>
+<g class="float"><g stroke="#4a4a52" stroke-width="1.6"><path d="M490 62 L440 36 M490 62 L540 34 M490 62 L440 92 M490 62 L548 90"/></g><circle cx="490" cy="62" r="10" fill="#ff5c38"/><g fill="#111114" stroke="#9c9ca4" stroke-width="1.6"><circle cx="440" cy="36" r="6"/><circle cx="540" cy="34" r="6"/><circle cx="440" cy="92" r="6"/><circle cx="548" cy="90" r="6"/></g></g>
+<text x="40" y="58" class="m" font-size="13" letter-spacing="1.5" fill="#ff5c38">EDTECH  /  8,000+ STUDENTS</text>
+<text x="38" y="112" class="f" font-size="40" font-weight="700" fill="#ededE8" letter-spacing="-1">Note Swift</text>
+<text x="40" y="158" class="f" font-size="18" fill="#9c9ca4">Multi-tenant school management cloud and</text><text x="40" y="184" class="f" font-size="18" fill="#9c9ca4">a React Native study app.</text>
+<rect x="40" y="236" width="83.39999999999999" height="28" rx="14" fill="none" stroke="#3a3a42"/><text x="81.69999999999999" y="255" text-anchor="middle" class="m" font-size="13" fill="#b8b8c0">Next.js</text><rect x="131.39999999999998" y="236" width="124.39999999999999" height="28" rx="14" fill="none" stroke="#3a3a42"/><text x="193.59999999999997" y="255" text-anchor="middle" class="m" font-size="13" fill="#b8b8c0">React Native</text><rect x="263.79999999999995" y="236" width="83.39999999999999" height="28" rx="14" fill="none" stroke="#3a3a42"/><text x="305.49999999999994" y="255" text-anchor="middle" class="m" font-size="13" fill="#b8b8c0">Node.js</text><rect x="355.19999999999993" y="236" width="83.39999999999999" height="28" rx="14" fill="none" stroke="#3a3a42"/><text x="396.8999999999999" y="255" text-anchor="middle" class="m" font-size="13" fill="#b8b8c0">MongoDB</text>
+</svg>
