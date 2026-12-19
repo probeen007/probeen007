@@ -26,7 +26,7 @@ Right now I'm a **Full Stack Developer at [AccessWorld Tech](https://www.accessw
   <a href="https://swostha.com"><img src="./assets/card-swostha.svg" width="49%" alt="Swostha: pharmacy, appointments, telemedicine and vaccination on one secure platform" /></a>
   <a href="https://noteswift.in"><img src="./assets/card-noteswift.svg" width="49%" alt="Note Swift: multi-tenant school management cloud and a React Native study app" /></a>
   <a href="https://github.com/probeen007/Mero-Link"><img src="./assets/card-merolink.svg" width="49%" alt="Mero Link: link-in-bio platform with themes, analytics and custom domains" /></a>
-  <a href="https://github.com/probeen007/Db-encryption-middleware"><img src="./assets/card-pii.svg" width="49%" alt="PII Encryption Middleware: field-level encryption for sensitive records" /></a>
+  <a href="https://mailuto.vercel.app"><img src="./assets/card-mailuto.svg" width="49%" alt="Mailuto: SaaS that schedules personalised recurring and bulk emails" /></a>
 </p>
 
 ## More I've built
