@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="150" viewBox="0 0 600 150" role="img" aria-label="Bhattarai Kitchenware">
+<style>.f{font-family:'Segoe UI',Inter,Helvetica,Arial,sans-serif}.m{font-family:'Cascadia Code',Consolas,'SF Mono',Menlo,monospace}.float{animation:fl 5s ease-in-out infinite}@keyframes fl{50%{transform:translateY(-4px)}}</style>
+<defs><radialGradient id="r" cx="1" cy=".5" r=".9"><stop offset="0" stop-color="#ff5c38" stop-opacity=".3"/><stop offset="1" stop-color="#ff5c38" stop-opacity="0"/></radialGradient></defs>
+<rect x=".5" y=".5" width="599" height="149" rx="18" fill="#111114" stroke="#2a2a30"/>
+<rect x="360" y="0" width="240" height="150" rx="18" fill="url(#r)"/>
+<g class="float"><path d="M514 46h8l6 28h26l6-20h-34" fill="none" stroke="#ff5c38" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="531" cy="82" r="3" fill="#ff5c38"/><circle cx="551" cy="82" r="3" fill="#ff5c38"/></g>
+<text x="32" y="44" class="m" font-size="12" letter-spacing="1.4" fill="#ff5c38">LIVE E-COMMERCE</text>
+<text x="30" y="84" class="f" font-size="28" font-weight="700" fill="#ededE8" letter-spacing="-.5">Bhattarai Kitchenware</text>
+<text x="32" y="116" class="f" font-size="16" fill="#9c9ca4">Online store with Stripe payments and an admin dashboard</text>
+</svg>

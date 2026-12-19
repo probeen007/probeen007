@@ -31,17 +31,17 @@ Right now I'm a **Full Stack Developer at [AccessWorld Tech](https://www.accessw
 
 ## More I've built
 
-| | |
-| :-- | :-- |
-| **[DriveSync](https://github.com/probeen007/GOMS-Software)** | Garage management: bookings, job check-in, quotations, PDF invoices and reminders |
-| **[Driver Drowsiness Detection](https://github.com/probeen007/Advance-Drowsiness-Detection-system)** | Computer vision that watches for driver fatigue and escalates alerts in stages |
-| **[Nep Stay](https://github.com/probeen007/Nep_Stay)** | Hostel search for students moving to Kathmandu, with maps and owner contact |
-| **[Bhattarai Kitchenware](https://github.com/probeen007/Bhattarai-Ecommerce-Nepal)** | Live online store with Stripe payments and an admin dashboard |
+<p align="center">
+  <a href="https://github.com/probeen007/GOMS-Software"><img src="./assets/mini-drivesync.svg" width="49%" alt="DriveSync: garage management" /></a>
+  <a href="https://github.com/probeen007/Advance-Drowsiness-Detection-system"><img src="./assets/mini-drowsiness.svg" width="49%" alt="Driver Drowsiness Detection" /></a>
+  <a href="https://github.com/probeen007/Nep_Stay"><img src="./assets/mini-nepstay.svg" width="49%" alt="Nep Stay: hostel search" /></a>
+  <a href="https://github.com/probeen007/Bhattarai-Ecommerce-Nepal"><img src="./assets/mini-bhattarai.svg" width="49%" alt="Bhattarai Kitchenware: live online store" /></a>
+</p>
 
 ## Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,nodejs,fastify,express,postgres,prisma,mongodb,redis,docker,vitest,py,opencv&perline=15" alt="TypeScript, React, Next.js, Tailwind CSS, Node.js, Fastify, Express, PostgreSQL, Prisma, MongoDB, Redis, Docker, Vitest, Python, OpenCV" />
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,nodejs,express,postgres,prisma,mongodb,redis,docker,vitest,py,opencv&perline=15" alt="TypeScript, React, Next.js, Tailwind CSS, Node.js, Express, PostgreSQL, Prisma, MongoDB, Redis, Docker, Vitest, Python, OpenCV" />
 </p>
 
 <br />
