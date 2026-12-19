@@ -1,35 +1,66 @@
-<h1 align="center">Hi 👋, I'm Prabin Bhattarai</h1>
-<h3 align="center">A passionate coder interested in Ai | Robotics | Fullstack</h3>
+<a href="https://www.prabin-bhattarai.com.np">
+  <img src="https://www.prabin-bhattarai.com.np/og.png" alt="Prabin Bhattarai, full stack developer" width="100%" />
+</a>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=probeen007&label=Profile%20views&color=0e75b6&style=flat" alt="probeen007" /> </p>
+<h1 align="center">Prabin Bhattarai</h1>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=probeen007" alt="probeen007" /></a> </p>
-
-- 🔭 I’m currently working on Growing Startups
-
-- 🌱  **Fullstack | Python**
-
-- 👨‍💻 All of my projects are available at [https://prabin-bhattarai.com.np/](https://prabin-bhattarai.com.np/)
-
-- 💬 Ask me about **MERN | PYTHON | AI**
-
-- 📫 How to reach me **pro.victus07@gmail.com**
-
-- 📄 Know about my experiences [https://prabin-bhattarai.com.np/](https://prabin-bhattarai.com.np/)
-
-- ⚡ Fun fact **Obsessed with Zuck !**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/prabin-bhattarai-78127b257/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/prabin-bhattarai-78127b257/" height="30" width="40" /></a>
-<a href="https://instagram.com/prabin_bhattarai__:)" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="prabin_bhattarai__:)" height="30" width="40" /></a>
+<p align="center">
+  <b>Full Stack Developer</b> in Kathmandu, Nepal. I build production healthcare and EdTech software, from database to interface.
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://www.prabin-bhattarai.com.np"><img src="https://img.shields.io/badge/Portfolio-prabin--bhattarai.com.np-D6381C?style=flat-square" alt="Portfolio" /></a>
+  <a href="https://www.prabin-bhattarai.com.np/Prabin-Bhattarai-Resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-18181B?style=flat-square" alt="Resume" /></a>
+  <a href="https://www.linkedin.com/in/prabin-bhattarai-78127b257/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:pro.victus07@gmail.com"><img src="https://img.shields.io/badge/Email-pro.victus07%40gmail.com-18181B?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=probeen007&show_icons=true&locale=en&layout=compact" alt="probeen007" /></p>
+<p align="center"><b>Open to full-time roles and freelance projects.</b></p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=probeen007&show_icons=true&locale=en" alt="probeen007" /></p>
+---
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=probeen007&" alt="probeen007" /></p>
+### Now
+
+- **Junior Full Stack Developer at [AccessWorld Tech](https://www.accessworld.net)**, building the [Swostha](https://swostha.com) digital health platform: pharmacy, appointments, telemedicine and vaccination, across PostgreSQL, Fastify services, an API gateway and Next.js portals.
+- **BSc in Computer Science** at King's College, Kathmandu (affiliated with Westcliff University, USA).
+
+### Selected work
+
+| Project | What I built | Stack |
+| --- | --- | --- |
+| **[Swostha](https://swostha.com)**<br><sub>Digital health platform, AccessWorld Tech</sub> | Patient complaints module end to end, 23 Rego authorization policies at the gateway, LiveKit video consultations, pharmacy safety checks | TypeScript, Next.js, Fastify, PostgreSQL, Prisma, Redis |
+| **[Note Swift](https://noteswift.in)**<br><sub>EdTech for 8,000+ NEB students</sub> | Multi-tenant School Management Cloud (pre-launch) with cross-tenant security tests, SikAI study assistant and math rendering in the React Native app | Next.js, React Native, Node.js, Express, MongoDB |
+| **[Mero Link](https://mero-link.vercel.app)**<br><sub>Co-founder</sub> | Link-in-bio platform: editor, themes, analytics, custom domains, and a self-run security audit | Next.js, React, NextAuth, MongoDB |
+
+### Projects that solve real problems
+
+- **[Mero Link](https://github.com/probeen007/Mero-Link)**: one page for every profile, shop and service a creator has.
+- **[PII Encryption Middleware](https://github.com/probeen007/Db-encryption-middleware)**: field-level encryption that keeps patient identifiers encrypted at rest.
+- **[DriveSync](https://github.com/probeen007/GOMS-Software)**: garage management for bookings, job check-in, quotations, PDF invoices and service reminders.
+- **[Driver Drowsiness Detection](https://github.com/probeen007/Advance-Drowsiness-Detection-system)**: real-time computer vision that watches a driver for signs of fatigue and escalates alerts in stages.
+- **[Nep Stay](https://github.com/probeen007/Nep_Stay)**: helps students moving to Kathmandu find and compare hostels.
+- **[Bhattarai Kitchenware](https://github.com/probeen007/Bhattarai-Ecommerce-Nepal)**: a live online store with Stripe payments and an admin dashboard.
+
+### Tech stack
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Fastify](https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+
+---
+
+<p align="center"><sub>More about my work, case studies and resume at <a href="https://www.prabin-bhattarai.com.np">prabin-bhattarai.com.np</a></sub></p>
